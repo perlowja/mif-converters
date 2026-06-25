@@ -1,0 +1,18 @@
+[project]
+name = "mif-converters"
+version = "0.1.0"
+description = "Reference converters between AI memory systems and the Memory Interchange Format (MIF) Container Profile"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = []   # core is stdlib; per-adapter extras below
+
+[project.optional-dependencies]
+mem0 = ["qdrant-client"]
+graphiti = ["neo4j"]
+cognee = []
+letta = []
+docling = ["docling"]
+
+[tool.setuptools]
+packages = ["adapters", "tools"]
